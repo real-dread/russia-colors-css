@@ -1,13 +1,7 @@
-If you want to get involved in making Simple.css better, please feel free to submit a pull request with any additions or changed you think would be suitable.
+# Contributing
 
-Alternatively, if you're not a coder, or don't want to submit a pull request, feel free to [submit an issue](https://github.com/kevquirk/simple.css/issues).
+Thanks for your interest! Edit `russia-colors.css` and describe the change in your pull request; the minified file is regenerated on release.
 
-## Contributing
+Colour changes must stay within the _Colors of Russia 2027_ palette (`--rc-*` variables) and keep text contrast at WCAG AA (4.5:1) or better.
 
-If you decide to contribute to this project, please edit the `simple.css`, once I merge your change, I will minify it myself.
-
-If you do add contributions, please add verbose commenting so I can understand the rationale for the changes/additions you are proposing.
-
-Thanks again for wanting to contribute to this project!
-
- -- Kev
+Layout and element styles come from [Simple.css](https://github.com/kevquirk/simple.css) — improvements that are not about colour are best proposed there.

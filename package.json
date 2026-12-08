@@ -1,30 +1,22 @@
 {
-  "name": "simpledotcss",
-  "version": "2.3.7",
-  "description": "Simple.css is a CSS template that allows you to make a good looking website really quickly.",
-  "main": "simple.css",
+  "name": "russia-colors-css",
+  "version": "1.0.0",
+  "description": "A tiny classless CSS framework for building UI in the official Colors of Russia 2027 palette. Based on Simple.css.",
+  "main": "russia-colors.css",
   "files": [
-    "simple.css",
-    "simple.min.css",
-    "simple-v1.css",
-    "simple-v1.min.css"
+    "russia-colors.css",
+    "russia-colors.min.css"
   ],
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/kevquirk/simple.css.git"
-  },
-  "author": "kevquirk",
+  "author": "Russia Colors 2027 CSS contributors (based on Simple.css by Kev Quirk)",
   "license": "MIT",
-  "bugs": {
-    "url": "https://github.com/kevquirk/simple.css/issues"
-  },
-  "homepage": "https://github.com/kevquirk/simple.css#readme",
   "keywords": [
     "css",
-    "html",
-    "simple.css",
-    "simplecss.org",
-    "simplecss",
-    "classless"
+    "classless",
+    "css-framework",
+    "palette",
+    "colors-of-russia-2027",
+    "russia",
+    "design-system",
+    "simple.css"
   ]
 }

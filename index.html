@@ -4,29 +4,28 @@
 <head>
 	<meta charset="utf-8">
 	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Simple.css Test Page</title>
+	<title>Russia Colors 2027 CSS — classless CSS in the Colors of Russia 2027 palette</title>
+	<meta name="description" content="A tiny classless CSS framework styled in the Colors of Russia 2027 palette: Victory Carnation, Amur Tiger, Ural Malachite, Aivazovsky Blue and Russian Arctic.">
 	<!-- The following are some stylesheets for testing -->
 	<!-- Sanitize.css reset -->
 	<!-- <link href="https://unpkg.com/sanitize.css" rel="stylesheet" /> -->
-	<!-- Latest release version of Simple.css -->
-	<!-- <link rel="stylesheet" href="https://unpkg.com/simpledotcss/simple.css"> -->
-	<!-- Latest commit from GitHub -->
-	<!-- <link rel="stylesheet" href="https://cdn.simplecss.org/simple.css"> -->
 	<!-- Local version -->
-	<link rel="stylesheet" href="simple.css">
+	<link rel="stylesheet" href="russia-colors.css">
 </head>
 
 <body id="top">
 	<header>
-		<h1>Simple.css Test Page</h1>
-		<p>This is a test page filled with common HTML elements.</p>
+		<a href="https://jino.ru/" style="display:inline-block;margin-top:2rem"><img src="jino-logo.svg" alt="Jino — cloud technologies" width="180" height="32"></a>
+		<h1>Russia Colors 2027 CSS</h1>
+		<p>A tiny classless CSS framework in the <strong>Colors of Russia 2027</strong> palette. Drop in one file
+			and plain HTML looks finished. Below are the palette and every common HTML element.</p>
 		<nav>
 			<ul>
-				<li><a class="current" href="#text">Text</a></li>
+				<li><a class="current" href="#palette">Palette</a></li>
+				<li><a href="#text">Text</a></li>
 				<li><a href="#embedded">Embedded content</a></li>
 				<li><a href="#forms">Form elements</a></li>
-				<li><a href="https://simplecss.org/">Project homepage</a></li>
-				<li><a href="https://github.com/kevquirk/simple.css">GitHub repo</a></li>
+				<li><a href="https://github.com/kevquirk/simple.css">Based on Simple.css</a></li>
 			</ul>
 		</nav>
 	</header>
@@ -85,6 +84,58 @@
 		</ul>
 	</nav>
 	<main>
+		<section id="palette">
+			<header>
+				<h1>The palette</h1>
+			</header>
+			<p>The <strong>Colors of Russia 2027</strong> palette was presented on 30&nbsp;November 2026 by the Council
+				for the Development and Promotion of the New Russian Style in Public Space at the National Center
+				&laquo;Russia&raquo;. Each shade is tied to an event, phenomenon or image important to the country in 2027.
+				All five colours are available as CSS variables.</p>
+			<table>
+				<thead>
+					<tr>
+						<th>Colour</th>
+						<th>Name and meaning</th>
+						<th>Codes</th>
+					</tr>
+				</thead>
+				<tbody>
+					<tr>
+						<td><span style="display:inline-block;width:3rem;height:3rem;border-radius:var(--standard-border-radius);background:var(--rc-carnation);border:1px solid var(--border)"></span></td>
+						<td><b>Victory Carnation</b><br><small>Remembrance of the feat and gratitude to the generation of victors. Red carnations are laid at memorials; 2027 marks 85 years since the start of the Battle of Stalingrad.</small></td>
+						<td style="white-space:nowrap"><code>#DC052D</code><br><small>RGB 220, 5, 45<br>CMYK 7, 100, 91, 1</small><br><small><code>--rc-carnation</code></small></td>
+					</tr>
+					<tr>
+						<td><span style="display:inline-block;width:3rem;height:3rem;border-radius:var(--standard-border-radius);background:var(--rc-tiger);border:1px solid var(--border)"></span></td>
+						<td><b>Amur Tiger</b><br><small>Care for nature that pays off. The colour of the Amur tiger, a rare species whose population is recovering thanks to protection.</small></td>
+						<td style="white-space:nowrap"><code>#DF8E4C</code><br><small>RGB 223, 142, 76<br>CMYK 10, 51, 80, 0</small><br><small><code>--rc-tiger</code></small></td>
+					</tr>
+					<tr>
+						<td><span style="display:inline-block;width:3rem;height:3rem;border-radius:var(--standard-border-radius);background:var(--rc-malachite);border:1px solid var(--border)"></span></td>
+						<td><b>Ural Malachite</b><br><small>The wealth of the land and the craft of Ural stone-cutters, the image of the Urals from Pavel Bazhov's tales of the Mistress of the Copper Mountain.</small></td>
+						<td style="white-space:nowrap"><code>#005F53</code><br><small>RGB 0, 95, 83<br>CMYK 90, 40, 67, 29</small><br><small><code>--rc-malachite</code></small></td>
+					</tr>
+					<tr>
+						<td><span style="display:inline-block;width:3rem;height:3rem;border-radius:var(--standard-border-radius);background:var(--rc-aivazovsky);border:1px solid var(--border)"></span></td>
+						<td><b>Aivazovsky Blue</b><br><small>The sea and the Russian school of painting: the sea wave from Ivan Aivazovsky's canvases; 2027 marks 210 years since the painter's birth.</small></td>
+						<td style="white-space:nowrap"><code>#5E848C</code><br><small>RGB 94, 132, 140<br>CMYK 67, 37, 39, 5</small><br><small><code>--rc-aivazovsky</code></small></td>
+					</tr>
+					<tr>
+						<td><span style="display:inline-block;width:3rem;height:3rem;border-radius:var(--standard-border-radius);background:var(--rc-arctic);border:1px solid var(--border)"></span></td>
+						<td><b>Russian Arctic</b><br><small>The northern expanses and the country's future: the cold shade of ice and snow of a region of strategic, economic, scientific and cultural importance.</small></td>
+						<td style="white-space:nowrap"><code>#D5E3EB</code><br><small>RGB 213, 227, 235<br>CMYK 15, 5, 4, 0</small><br><small><code>--rc-arctic</code></small></td>
+					</tr>
+				</tbody>
+			</table>
+			<aside>
+				<b>How the palette is used.</b> Light theme: Ural Malachite for links and buttons, Aivazovsky Blue for
+				borders and secondary text, Russian Arctic for backgrounds, Victory Carnation for code, Amur Tiger for
+				highlights. Dark theme: Amur Tiger becomes the accent. All text meets WCAG&nbsp;AA contrast.
+			</aside>
+			<p><button>Primary button</button> <a class="button" href="#palette">Link button</a>
+				<mark>Marked text</mark> <code>inline code</code></p>
+		</section>
 		<section id="text">
 			<header>
 				<h1>Text</h1>
@@ -1109,7 +1160,9 @@
 		</section>
 	</main>
 	<footer>
-		<p>Based on <a href="http://github.com/cbracco/html5-test-page">HTML5-test-page</a> by cbracco.</p>
+		<p>Russia Colors 2027 CSS is based on <a href="https://github.com/kevquirk/simple.css">Simple.css</a> by Kev Quirk
+			(MIT License). Test page based on <a href="http://github.com/cbracco/html5-test-page">HTML5-test-page</a> by cbracco.</p>
+		<p>Not affiliated with the National Center &laquo;Russia&raquo; or any government body. The palette is used as published.</p>
 	</footer>
 </body>
 
