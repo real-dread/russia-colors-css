@@ -1,4 +1,4 @@
-<p align="center"><a href="https://jino.ru/"><img src="jino-logo.svg" alt="Jino — cloud technologies" width="240"></a></p>
+<p align="center"><a href="https://jino.ru/"><picture><source media="(prefers-color-scheme: dark)" srcset="jino-logo-dark.svg"><img src="jino-logo.svg" alt="Jino — cloud technologies" width="240"></picture></a></p>
 
 # Russia Colors 2027 CSS
 
