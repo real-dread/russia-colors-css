@@ -20,11 +20,11 @@ environment, and a new one will be chosen every year.
 
 | | Colour | HEX | RGB | CMYK | CSS variable | Meaning |
 |---|---|---|---|---|---|---|
-| 🟥 | **Victory Carnation** | `#DC052D` | 220, 5, 45 | 7, 100, 91, 1 | `--rc-carnation` | Remembrance and gratitude to the generation of victors. Red carnations are laid at memorials; 2027 marks 85 years since the start of the Battle of Stalingrad. |
-| 🟧 | **Amur Tiger** | `#DF8E4C` | 223, 142, 76 | 10, 51, 80, 0 | `--rc-tiger` | Care for nature that pays off: the Amur tiger, a rare species whose population is recovering thanks to protection. |
-| 🟩 | **Ural Malachite** | `#005F53` | 0, 95, 83 | 90, 40, 67, 29 | `--rc-malachite` | The wealth of the land and the craft of Ural stone-cutters; the image of the Urals from Pavel Bazhov's tales. |
-| 🟦 | **Aivazovsky Blue** | `#5E848C` | 94, 132, 140 | 67, 37, 39, 5 | `--rc-aivazovsky` | The sea and the Russian school of painting; 2027 marks 210 years since Ivan Aivazovsky's birth. |
-| ⬜ | **Russian Arctic** | `#D5E3EB` | 213, 227, 235 | 15, 5, 4, 0 | `--rc-arctic` | The northern expanses and the country's future: the cold shade of Arctic ice and snow. |
+| 🟥 | **Victory Carnation** | `#DC052D` | 220, 5, 45 | 7, 100, 91, 1 | `--rc-carnation` | A colour of the grateful memory of generations and of the strength of a people able to withstand any trial. Red carnations are brought to memorials and laid at the Eternal Flame; 2027 marks 85 years since the Battle of Stalingrad, which opened the way to Victory. In Russian culture red has long stood for beauty and celebration. |
+| 🟧 | **Amur Tiger** | `#DF8E4C` | 223, 142, 76 | 10, 51, 80, 0 | `--rc-tiger` | A colour of strength, courage and harmony with nature. The Amur tiger is one of the best-known symbols of the Russian Far East; on the brink of extinction in the 20th century, its population has recovered thanks to protection. Yellow-orange conveys energy, movement and the warmth of the sun. |
+| 🟩 | **Ural Malachite** | `#005F53` | 0, 95, 83 | 90, 40, 67, 29 | `--rc-malachite` | A colour of depth and creation, of craftsmanship and diligence. Deep green recalls the forests, mountains and hidden treasures of the Urals, the stone-cutters who turned stone into works of art, and Pavel Bazhov's tales that made the image of the Urals known far beyond the region. |
+| 🟦 | **Aivazovsky Blue** | `#5E848C` | 94, 132, 140 | 67, 37, 39, 5 | `--rc-aivazovsky` | A colour of faith, hope, development and change. It is tied to the Black Sea and the canvases of Ivan Aivazovsky, whose 210th anniversary falls in 2027, and blends the shades of storm waves, thunderclouds and clear sky: a reminder that light can be seen even in hard times. |
+| ⬜ | **Russian Arctic** | `#D5E3EB` | 213, 227, 235 | 15, 5, 4, 0 | `--rc-arctic` | A colour of purity, resilience, reliability, scale and wide-open horizons. Grey-blue conveys the austere beauty of the North, where ice, snow, water and sky change with the season and the weather. The Arctic means natural resources, transport routes, science and infrastructure, and is home to indigenous peoples who keep their traditions. |
 
 ## Installation
 
